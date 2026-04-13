@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIVIL.OS // SYSTEM_TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="authGate" class="auth-container">
+        <div class="auth-box glitch-wrapper">
+            <div class="auth-header">
+                <div class="logo">CIVIL<span>.OS</span></div>
+                <p id="authSubtitle" class="sys-msg">INITIALIZING SECURITY PROTOCOL...</p>
+            </div>
+
+            <form id="formSetup" class="auth-form" style="display: none;">
+                <p class="warning-text">>> WELCOME. PLEASE SETUP ADMIN CREDENTIALS.</p>
+                <div class="input-group"><label>NEW_USERNAME</label><input type="text" id="setupUser" required></div>
+                <div class="input-group"><label>NEW_PASSWORD</label><input type="password" id="setupPass" required></div>
+                <button type="submit" class="btn-cyber w-100">REGISTER_ADMIN()</button>
+            </form>
+
+            <form id="formLogin" class="auth-form" style="display: none;">
+                <p class="info-text">>> AUTHORIZATION REQUIRED.</p>
+                <div class="input-group"><label>USERNAME</label><input type="text" id="loginUser" required></div>
+                <div class="input-group"><label>PASSWORD</label><input type="password" id="loginPass" required></div>
+                <div id="loginError" class="error-text" style="display: none;">ACCESS DENIED. Invalid Credentials.</div>
+                <button type="submit" class="btn-cyber w-100">LOGIN()</button>
+                <button type="button" id="btnForgot" class="btn-cyber-outline w-100 mt-3" style="display: none; border-color: #ff003c; color: #ff003c;">OVERRIDE_SECURITY()</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="mainApp" style="display: none;">
+        
+        <nav class="cyber-nav">
+            <div class="logo">CIVIL<span>.OS</span><span class="cursor">_</span></div>
+            <ul class="nav-links">
+                <li><a href="#" data-target="home" class="active">DASHBOARD</a></li>
+                <li><a href="#" data-target="profile">PROFIL</a></li>
+                <li><a href="#" data-target="portfolio">DATABASE_PROYEK</a></li>
+                <li><a href="#" data-target="admin" class="btn-neon">UPLOAD_DATA</a></li>
+                <li><a href="#" id="btnLogout" style="color: #ff003c; text-shadow: 0 0 5px red;">[LOGOUT]</a></li>
+            </ul>
+        </nav>
+
+        <main class="app-container">
+            
+            <section id="home" class="page active">
+                <div class="dash-header mb-4 reveal-anim">
+                    <div class="sys-status blink-slow" style="color: #0f0;">[SYS.ONLINE] // SECURE_CONNECTION_ESTABLISHED</div>
+                    <h1 class="hero-title"><span id="typewriterText"></span><span class="cursor">_</span></h1>
+                    <p class="cyber-text">Terminal Arsitektur & Struktur Otomatis. Memantau parameter proyek secara real-time.</p>
+                </div>
+
+                <div class="dash-bento-grid">
+                    
+                    <div class="bento-box dossier-card reveal-anim" style="animation-delay: 0.1s;">
+                        <div class="bento-corner-tl"></div><div class="bento-corner-br"></div>
+                        <h3 class="sys-tag mb-3">>> DOSSIER_PENGGUNA</h3>
+                        <div class="dossier-content">
+                            <div class="dossier-avatar-wrap">
+                                <div class="scan-line-anim"></div>
+                                <img id="dashAvatar" src="" alt="Avatar">
+                                <div class="target-overlay"></div>
+                            </div>
+                            <div class="dossier-info">
+                                <h2 id="dashName" class="neon-cyan-text glitch-hover">...</h2>
+                                <p class="role-text" style="color: var(--neon-blue); font-weight: bold;">CIVIL_ENGINEER // DRAFTER</p>
+                                <div class="dossier-list mt-3">
+                                    <div class="d-row"><span>LOC_</span> <span id="dashLoc" class="text-white">...</span></div>
+                                    <div class="d-row"><span>EDU_</span> <span id="dashEdu" class="text-white">...</span></div>
+                                    <div class="d-row"><span>STATUS_</span> <span style="color:#0f0;">ACTIVE</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-box stats-card reveal-anim" style="animation-delay: 0.2s;">
+                        <h3 class="sys-tag mb-3">>> DATABASE_METRICS</h3>
+                        <div class="stat-circle-wrap">
+                            <div class="stat-circle pulse-anim">
+                                <h2 id="statTotalProyek">0</h2>
+                                <span>PROYEK</span>
+                            </div>
+                            <div class="stat-details">
+                                <p>> SECURITY: <span style="color:#0f0;">OPTIMAL</span></p>
+                                <p>> UPTIME: <span>99.9%</span></p>
+                                <p>> RENDER_ENGINE: <span>READY</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-box skills-card reveal-anim" style="animation-delay: 0.3s;">
+                        <h3 class="sys-tag mb-3">>> KEAHLIAN_SISTEM</h3>
+                        <div class="skill-bar"><span class="skill-label">AutoCAD / Pemodelan 2D-3D</span><div class="bar"><div class="fill glowing-bar" style="width: 95%;"></div></div></div>
+                        <div class="skill-bar"><span class="skill-label">SAP2000 / Analisis Struktur</span><div class="bar"><div class="fill glowing-bar" style="width: 85%;"></div></div></div>
+                        <div class="skill-bar"><span class="skill-label">Ms. Project / Manajemen Waktu</span><div class="bar"><div class="fill glowing-bar" style="width: 80%;"></div></div></div>
+                    </div>
+
+                    <div class="bento-box terminal-card reveal-anim" style="animation-delay: 0.4s;">
+                        <div class="terminal-header">
+                            <span>TERMINAL_LOG</span>
+                            <div class="dots"><span style="background:red;"></span><span style="background:yellow;"></span><span style="background:green;"></span></div>
+                        </div>
+                        <div class="terminal-body" id="terminalLog">
+                            <p>> Initializing Civil.OS Core...</p>
+                            <p>> Loading user profile data... <span style="color:#0f0;">[OK]</span></p>
+                            <p>> Connecting to project database... <span style="color:#0f0;">[OK]</span></p>
+                            <p>> System ready. Waiting for commands.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="profile" class="page">
+                <div class="page-header"><h2>IDENTITAS_PENGGUNA</h2><div class="decor-line"></div></div>
+                <div class="profile-layout">
+                    <div class="profile-card user-data-card">
+                        <div class="img-frame"><img id="displayFoto" src="" alt="Foto Profil"></div>
+                        <button class="btn-cyber-small nav-trigger w-100 mt-3" data-target="edit-profile">EDIT_PARAMETER()</button>
+                    </div>
+                    <div class="profile-details user-data-card">
+                        <div class="data-row"><span class="label">NAMA_LENGKAP:</span> <span class="value" id="dispNama">...</span></div>
+                        <div class="data-row"><span class="label">LOKASI_ASAL:</span> <span class="value" id="dispAsal">...</span></div>
+                        <div class="data-row"><span class="label">UNIVERSITAS:</span> <span class="value" id="dispUniv">...</span></div>
+                        <div class="data-row"><span class="label">FAK/JURUSAN:</span> <span class="value" id="dispJurusan">...</span></div>
+                        <div class="data-row"><span class="label">TAHUN_LULUS:</span> <span class="value" id="dispTahun">...</span></div>
+                        <h3 class="sub-heading mt-4">KONEKSI_JARINGAN</h3>
+                        <div class="data-row"><span class="label">WHATSAPP:</span> <span class="value" id="dispWa">...</span></div>
+                        <div class="data-row"><span class="label">GMAIL:</span> <span class="value" id="dispGmail">...</span></div>
+                        <div class="data-row"><span class="label">INSTAGRAM:</span> <span class="value" id="dispIg">...</span></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="edit-profile" class="page">
+                <div class="page-header"><h2>UPDATE_PARAMETER_PROFIL</h2><div class="decor-line"></div></div>
+                <div class="form-container">
+                    <form id="formProfile">
+                        <div class="input-grid">
+                            <div class="input-group"><label>NAMA_LENGKAP</label><input type="text" id="inpNama" required></div>
+                            <div class="input-group"><label>LOKASI_ASAL</label><input type="text" id="inpAsal"></div>
+                            <div class="input-group"><label>UNIVERSITAS</label><input type="text" id="inpUniv"></div>
+                            <div class="input-group"><label>JURUSAN</label><input type="text" id="inpJurusan"></div>
+                            <div class="input-group"><label>TAHUN_LULUS</label><input type="number" id="inpTahun"></div>
+                            <div class="input-group"><label>WHATSAPP</label><input type="text" id="inpWa"></div>
+                            <div class="input-group"><label>GMAIL</label><input type="email" id="inpGmail"></div>
+                            <div class="input-group"><label>INSTAGRAM</label><input type="text" id="inpIg"></div>
+                            <div class="input-group" style="grid-column: 1 / -1;"><label>FOTO_PROFIL</label><input type="file" id="inpFoto" accept="image/*"></div>
+                        </div>
+                        <button type="submit" class="btn-cyber w-100 mt-4">SIMPAN_DATA()</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="portfolio" class="page">
+                <div class="page-header"><h2>DATABASE_PROYEK</h2><div class="decor-line"></div></div>
+                <div id="projectGrid" class="cyber-grid"></div>
+            </section>
+
+            <section id="admin" class="page">
+                <div class="page-header"><h2>INPUT_DATA_PROYEK_BARU</h2><div class="decor-line"></div></div>
+                <div class="form-container">
+                    <form id="projectForm">
+                        <div class="input-group mb-3"><label>NAMA_PROYEK</label><input type="text" id="projectName" required></div>
+                        <div class="input-grid mb-3">
+                            <div class="input-group">
+                                <label>KATEGORI_KONSTRUKSI</label>
+                                <select id="projectType">
+                                    <option value="GEDUNG">GEDUNG</option><option value="RESIDENSIAL">RESIDENSIAL</option><option value="INFRASTRUKTUR">INFRASTRUKTUR</option>
+                                </select>
+                            </div>
+                            <div class="input-group"><label>SOFTWARE_ENGINEERING</label><input type="text" id="projectSoftware"></div>
+                        </div>
+                        <div class="input-group mb-3"><label>SPESIFIKASI_TEKNIS</label><textarea id="projectDesc" rows="4" required></textarea></div>
+                        <div class="input-group mb-4"><label>UPLOAD_BLUEPRINT (Image)</label><input type="file" id="projectImage" accept="image/*" required></div>
+                        <button type="submit" class="btn-cyber w-100">EXECUTE_UPLOAD()</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
