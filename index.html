@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civil Engineering Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="premium-nav">
+        <div class="logo">Civil<span class="text-accent">Porto.</span></div>
+        <ul class="nav-links">
+            <li><a href="#" data-target="home" class="active">Beranda</a></li>
+            <li><a href="#" data-target="profile">Data CV</a></li>
+            <li><a href="#" data-target="portfolio">Galeri Proyek</a></li>
+            
+            <li class="guest-only"><a href="#" data-target="auth" class="btn-accent-small">Masuk / Daftar</a></li>
+            
+            <li class="admin-only" style="display: none;"><a href="#" data-target="admin" class="btn-primary-small">Upload File</a></li>
+            <li class="admin-only" style="display: none;"><a href="#" id="btnLogout" class="text-accent font-bold">Keluar</a></li>
+        </ul>
+    </nav>
+
+    <main class="app-container">
+        
+        <section id="home" class="page active fade-in">
+            <div class="hero-banner mb-4">
+                <div class="hero-text">
+                    <span class="badge-accent mb-2">Portfolio Profesional</span>
+                    <h1 class="font-bold text-xl mb-1 text-dark">Arsitektur & Rekayasa Struktur</h1>
+                    <p class="text-muted">Mewujudkan rancangan presisi melalui Detail Engineering Design (DED) dan perhitungan biaya yang akurat.</p>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number text-primary" id="statTotalProyek">0</span>
+                    <span class="stat-label">Total Proyek<br>Diselesaikan</span>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="grid-col-left">
+                    <div class="premium-card text-center mb-4">
+                        <img id="dashAvatar" src="" alt="Profile" class="avatar-lg mx-auto mb-3">
+                        <h2 id="dashName" class="font-bold text-lg text-dark">...</h2>
+                        <p class="text-accent font-medium text-sm mb-3">Drafter, Estimator, 3D Modeling</p>
+                        <p id="dashTentang" class="text-sm text-muted text-left line-clamp-3">...</p>
+                        <div class="divider"></div>
+                        <div class="contact-mini text-left text-sm text-muted">
+                            <p>📧 <span id="dashEmailMini">...</span></p>
+                            <p>📱 <span id="dashWaMini">...</span></p>
+                            <p>📍 <span id="dashLocMini">...</span></p>
+                        </div>
+                    </div>
+                    <div class="premium-card">
+                        <h3 class="font-bold text-md mb-3 text-dark">Keahlian Utama</h3>
+                        <div class="skills-tags">
+                            <span class="tag">AutoCAD 2D</span> <span class="tag">Sketchup 3D</span>
+                            <span class="tag">Menghitung RAB</span> <span class="tag">Ms. Office</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-col-right">
+                    <div class="premium-card mb-4">
+                        <h3 class="font-bold text-md mb-3 text-dark">Pengalaman Kerja</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <h4 class="font-bold text-dark text-md">Technical Assistant</h4>
+                                <p class="text-primary text-sm font-medium">PT. Merapi Daya Nusantara | Agust 2024 - Okt 2024</p>
+                                <p class="text-sm text-muted mt-1">- Mengontrol pekerjaan meubel furniture.<br>- Mengawasi berjalannya project.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <h4 class="font-bold text-dark text-md">Drafter Sipil & Interior</h4>
+                                <p class="text-primary text-sm font-medium">PT. Assami Ananda | Feb 2023 - Juli 2024</p>
+                                <p class="text-sm text-muted mt-1">- Membuat gambar kerja & 3D interior.<br>- Menghitung Estimasi Biaya (RAB).</p>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <h4 class="font-bold text-dark text-md">Inspektor Konstruksi Main Dam</h4>
+                                <p class="text-primary text-sm font-medium">PT. Indra Karya (Persero) | Juli 2022 - Des 2022</p>
+                                <p class="text-sm text-muted mt-1">- Mengawasi struktur perkerasan jalan beton (Rigid Pavement).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="premium-card">
+                        <h3 class="font-bold text-md mb-3 text-dark">Pendidikan</h3>
+                        <div class="edu-box">
+                            <h4 class="font-bold text-dark" id="dashUniv">...</h4>
+                            <p class="text-accent text-sm font-medium mb-1" id="dashJurusan">...</p>
+                            <p class="text-sm text-muted">Tahun Kelulusan: <span id="dashTahun">...</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profile" class="page fade-in">
+            <div class="page-header">
+                <h2>Curriculum Vitae</h2>
+                <p class="text-muted">Informasi personal dan kontak profesional.</p>
+            </div>
+            <div class="premium-card mb-4">
+                <div class="flex-align mb-4">
+                    <img id="displayFoto" src="" alt="Profile" class="avatar-xl">
+                    <div>
+                        <h2 class="font-bold text-xl text-dark" id="dispNama">...</h2>
+                        <p class="text-primary mb-2 font-medium">Civil Engineering Professional</p>
+                        <button class="btn-primary-outline nav-trigger admin-only" data-target="edit-profile" style="display: none;">Edit Data Profil</button>
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="info-grid mt-4">
+                    <div class="info-item"><span class="label">Alamat Domisili</span><span class="val" id="dispAsal">...</span></div>
+                    <div class="info-item"><span class="label">Email</span><span class="val" id="dispGmail">...</span></div>
+                    <div class="info-item"><span class="label">No. Telepon / WA</span><span class="val" id="dispWa">...</span></div>
+                    <div class="info-item" style="grid-column: 1/-1;"><span class="label">Tentang Saya</span><span class="val text-muted text-sm leading-relaxed" id="dispTentang">...</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="page fade-in">
+            <div class="page-header"><h2>Galeri Proyek</h2><p class="text-muted">Dokumentasi hasil kerja, DED, dan pemodelan.</p></div>
+            <div id="projectGrid" class="modern-grid"></div>
+        </section>
+
+        <section id="auth" class="page fade-in">
+            <div class="auth-container max-w-500 mx-auto mt-4">
+                <div class="premium-card">
+                    <div class="text-center mb-4">
+                        <h2 class="font-bold text-xl text-dark mb-1">Akses Admin</h2>
+                        <p class="text-muted text-sm">Silakan masuk untuk mengelola portofolio.</p>
+                    </div>
+
+                    <div class="auth-tabs">
+                        <button class="tab-btn active" id="tabLogin">Masuk</button>
+                        <button class="tab-btn" id="tabRegister">Daftar</button>
+                    </div>
+
+                    <form id="formLogin" class="auth-form">
+                        <div class="input-group"><label>Email</label><input type="email" id="loginEmail" required></div>
+                        <div class="input-group"><label>Password</label><input type="password" id="loginPass" required></div>
+                        <div id="loginError" class="error-msg" style="display: none;"></div>
+                        <button type="submit" class="btn-primary w-100">Masuk ke Akun</button>
+                    </form>
+
+                    <form id="formRegister" class="auth-form" style="display: none;">
+                        <div class="input-group"><label>Nama Admin</label><input type="text" id="regName" required></div>
+                        <div class="input-group"><label>Email</label><input type="email" id="regEmail" required></div>
+                        <div class="input-group"><label>Password Baru</label><input type="password" id="regPass" required></div>
+                        <div id="regError" class="error-msg" style="display: none;"></div>
+                        <button type="submit" class="btn-accent w-100">Buat Akun Admin</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="edit-profile" class="page fade-in">
+            <div class="page-header"><h2>Edit Data Profil</h2></div>
+            <div class="premium-card max-w-800 mx-auto">
+                <form id="formProfile">
+                    <div class="input-grid">
+                        <div class="input-group"><label>Nama Lengkap</label><input type="text" id="inpNama" required></div>
+                        <div class="input-group"><label>Alamat Domisili</label><input type="text" id="inpAsal"></div>
+                        <div class="input-group"><label>Email Kontak</label><input type="email" id="inpGmail"></div>
+                        <div class="input-group"><label>Nomor Telp / WA</label><input type="text" id="inpWa"></div>
+                        <div class="input-group"><label>Universitas</label><input type="text" id="inpUniv"></div>
+                        <div class="input-group"><label>Jurusan & IPK</label><input type="text" id="inpJurusan"></div>
+                        <div class="input-group"><label>Tahun Lulus</label><input type="text" id="inpTahun"></div>
+                        <div class="input-group"><label>Ganti Foto (Opsional)</label><input type="file" id="inpFoto" accept="image/*"></div>
+                    </div>
+                    <div class="input-group mt-3"><label>Tentang Saya</label><textarea id="inpTentang" rows="4"></textarea></div>
+                    <button type="submit" class="btn-primary w-100 mt-4">Simpan Pembaruan</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="admin" class="page fade-in">
+            <div class="page-header"><h2>Upload Dokumen Proyek</h2></div>
+            <div class="premium-card max-w-800 mx-auto">
+                <form id="projectForm">
+                    <div class="input-group mb-3"><label>Judul Proyek</label><input type="text" id="projectName" required></div>
+                    <div class="input-grid mb-3">
+                        <div class="input-group">
+                            <label>Kategori Pekerjaan</label>
+                            <select id="projectType">
+                                <option value="Drafter">Drafter (2D/3D)</option>
+                                <option value="Estimator">Estimasi Biaya (RAB)</option>
+                                <option value="Inspektor">Inspektor Lapangan</option>
+                            </select>
+                        </div>
+                        <div class="input-group"><label>Software Utama</label><input type="text" id="projectSoftware"></div>
+                    </div>
+                    <div class="input-group mb-3"><label>Deskripsi & Spesifikasi</label><textarea id="projectDesc" rows="4" required></textarea></div>
+                    <div class="input-group mb-4"><label>Upload Gambar DED/Render</label><input type="file" id="projectImage" accept="image/*" required></div>
+                    <button type="submit" class="btn-primary w-100">Simpan ke Galeri</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
